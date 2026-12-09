@@ -1,0 +1,7 @@
+{
+  "b1_final_train_mse": 0.09693121269833016,
+  "b1_final_val_mse": 0.09639678980435186,
+  "constant_mean_img_val_mse": 0.0869653787726208,
+  "partA_best_val_mse": 0.02139374756714434,
+  "max_output_diff_across_images": 0.0
+}

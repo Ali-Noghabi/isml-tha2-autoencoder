@@ -1,0 +1,14 @@
+{
+  "fixed_epochs": 20,
+  "baseline_mean_mse": 0.0869653787726208,
+  "best_trainable": {
+    "lr": 100.0,
+    "sigma2": 0.0,
+    "val_mse": 0.0870037601782358
+  },
+  "worst_trainable": {
+    "lr": 1e-05,
+    "sigma2": 1.0,
+    "val_mse": 0.4236189668650446
+  }
+}

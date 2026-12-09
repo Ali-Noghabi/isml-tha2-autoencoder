@@ -1,0 +1,15 @@
+{
+  "input_dim": 784,
+  "hidden_dims": [
+    128
+  ],
+  "latent_dim": 16,
+  "lr": 0.5,
+  "batch_size": 32,
+  "max_epochs": 60,
+  "patience": 8,
+  "seed": 42,
+  "best_epoch": 60,
+  "best_val_mse": 0.02139374756714434,
+  "final_train_mse": 0.021449014665161942
+}
